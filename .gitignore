@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Logs
+logs/
+
+# Generated articles (auto-generated, large files)
+articles/*.html
+
+# Python cache
+__pycache__/
+*.pyc
