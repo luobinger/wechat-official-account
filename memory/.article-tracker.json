@@ -4,10 +4,38 @@
       "date": "2026-05-10",
       "weekday": "星期日",
       "filename": "卫心研科技每日情报|2026年5月10日（星期日）.md",
-      "topics": ["GPT-5.5", "Claude Opus 4.7", "DeepSeek-V4", "Kimi K2.6", "Qwen3.6-27B", "Gemini 3.1", "GLM-5", "Agent Frameworks"],
+      "topics": [
+        "GPT-5.5",
+        "Claude Opus 4.7",
+        "DeepSeek-V4",
+        "Kimi K2.6",
+        "Qwen3.6-27B",
+        "Gemini 3.1",
+        "GLM-5",
+        "Agent Frameworks"
+      ],
       "word_count": "~8000",
       "status": "published",
       "cover_html": "卫心研科技每日情报|2026年5月10日（星期日）.html"
+    },
+    {
+      "date": "2026-05-11",
+      "weekday": "星期一",
+      "filename": "卫心研科技每日情报|2026年05月11日（星期一）.md",
+      "topics": [
+        "GPT-5.6 Canary",
+        "Claude Jupiter",
+        "GPT-Realtime-2",
+        "Gemma 4",
+        "OpenSeeker-v2",
+        "Neuro-Symbolic Agents",
+        "LittleLamb",
+        "Spec-Driven Development",
+        "AgentHarm"
+      ],
+      "word_count": "~8000",
+      "status": "published",
+      "cover_html": "卫心研科技每日情报|2026年05月11日（星期一）.html"
     }
   ]
 }

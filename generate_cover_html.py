@@ -4,8 +4,9 @@
 import base64, os, sys
 from datetime import datetime
 
-ARTICLES_DIR = "/Users/luobinger/Documents/06-claudecode/02-微信公众号/articles"
-QR_PATH = "/Users/luobinger/Documents/06-claudecode/02-微信公众号/IMG_2812.JPG"
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+ARTICLES_DIR = os.path.join(SCRIPT_DIR, "articles")
+QR_PATH = os.path.join(SCRIPT_DIR, "IMG_2812.JPG")
 
 # Read args
 if len(sys.argv) >= 4:
